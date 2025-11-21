@@ -14,35 +14,35 @@ form.addEventListener('submit', function(e) {
     let isValid = true;
 
     // Nombre completo
-    const fullName = document.getElementById('fullName').value.trim();
-    if (fullName.length < 3) {
-        document.getElementById('fullName').classList.add('is-invalid');
-        document.getElementById('nameError').textContent = 'El nombre debe tener al menos 3 caracteres.';
+    const Nombrecompleto = document.getElementById('Nombrecompleto').value.trim();
+    if (Nombrecompleto.length < 3) {
+        document.getElementById('Nombrecompleto').classList.add('is-invalid');
+        document.getElementById('NombrecompletoError').textContent = 'El nombre debe tener al menos 3 caracteres.';
         isValid = false;
     }
 
     // Correo electrónico
-    const email = document.getElementById('email').value.trim();
+    const Correo = document.getElementById('Correo').value.trim();
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    if (!emailRegex.test(email)) {
-        document.getElementById('email').classList.add('is-invalid');
-        document.getElementById('emailError').textContent = 'Ingrese un correo electrónico válido.';
+    if (!emailRegex.test(Correo)) {
+        document.getElementById('Correo').classList.add('is-invalid');
+        document.getElementById('CorreoError').textContent = 'Ingrese un correo electrónico válido.';
         isValid = false;
     }
 
     // Edad
-    const age = parseInt(document.getElementById('age').value);
-    if (isNaN(age) || age < 18 || age > 99) {
-        document.getElementById('age').classList.add('is-invalid');
-        document.getElementById('ageError').textContent = 'La edad debe estar entre 18 y 99 años.';
+    const Edad = parseInt(document.getElementById('Edad').value);
+    if (isNaN(Edad) || Edad < 18 || age > 99) {
+        document.getElementById('Edad').classList.add('is-invalid');
+        document.getElementById('EdadError').textContent = 'La edad debe estar entre 18 y 99 años.';
         isValid = false;
     }
 
     // Lenguaje
-    const language = document.getElementById('language').value;
-    if (language === '') {
-        document.getElementById('language').classList.add('is-invalid');
-        document.getElementById('languageError').textContent = 'Debe seleccionar un lenguaje.';
+    const lenguaje  = document.getElementById('lenguaje ').value;
+    if (lenguaje  === '') {
+        document.getElementById('lenguaje ').classList.add('is-invalid');
+        document.getElementById('lenguaje Error').textContent = 'Debe seleccionar un lenguaje.';
         isValid = false;
     }
 
