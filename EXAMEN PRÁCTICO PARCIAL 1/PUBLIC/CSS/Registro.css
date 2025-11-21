@@ -1,0 +1,39 @@
+body {
+    background: linear-gradient(135deg, #0c55c4 0%, #fcfcfc 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+.card {
+    border: none;
+    border-radius: 1rem;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+.card-header {
+    background-color: #10b4dd;
+    color: white;
+    border-radius: 1rem 1rem 0 0 !important;
+    text-align: center;
+    padding: 1.5rem;
+}
+.btn-primary {
+    background-color: #14c0b2;
+    border: none;
+    padding: 0.75rem;
+    font-weight: 600;
+}
+.btn-primary:hover {
+    background-color: #2d0fb1;
+}
+.form-control, .form-select {
+    padding: 0.75rem 1rem;
+    border-radius: 0.5rem;
+}
+.alert-instructions {
+    background-color: #e0e7ff;
+    border-left: 5px solid #dd6c10;
+    color: #dd6c10;
+}
+.success-message {
+    display: none;
+}

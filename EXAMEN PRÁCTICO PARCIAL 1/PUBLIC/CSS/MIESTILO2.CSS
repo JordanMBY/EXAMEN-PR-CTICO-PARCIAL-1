@@ -1,0 +1,64 @@
+/* CSS Document */
+table {
+	width: 100%; 
+	max-width: 1000px; 
+	margin: 0 auto;
+    border-collapse: collapse;
+    border: 1px solid #ccc;
+	background-color: aliceblue;
+
+        }
+td {
+    padding: 15px;
+    vertical-align: top;
+    border: 1px solid #ccc;
+        }
+img {
+    max-width: 100%; 
+    height: auto; 
+    display: block;         }
+h2 {
+    color: #333;
+    text-align: center;
+    margin: 0;
+}
+
+h3 {
+    color: #444;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+label {
+    display: inline-block;
+    width: 150px;
+    font-weight: bold;
+    color: #555;
+}
+
+input[type="text"], input[type="date"], input[type="email"], input[type="tel"], select {
+    width: calc(100% - 160px);
+    padding: 8px;
+    margin: 5px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+input[type="radio"] {
+    margin: 10px 5px 10px 150px;
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto;
+    font-size: 16px;
+}
+

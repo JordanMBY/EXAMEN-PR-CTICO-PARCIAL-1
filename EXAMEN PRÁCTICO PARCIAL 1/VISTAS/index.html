@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - Plataforma de Desarrollo</title>
+
+    <link rel="stylesheet" href="../PUBLIC/CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="../PUBLIC/CSS/Registro.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-md-6 col-lg-5">
+
+            <div class="card mt-5">
+                <div class="card-header">
+                    <h3 class="mb-0"><i class="bi bi-code-slash"></i> Registro de Desarrollador</h3>
+                </div>
+                <div class="card-body p-4">
+
+                    <form id="registrationForm" novalidate>
+                        <div class="mb-3">
+                            <label for="fullName" class="form-label">Nombre completo <span class="text-danger">*</span></label>
+                            <input type="text" class="form-control" id="fullName" required autocomplete="name">
+                            <div class="invalid-feedback" id="nameError"></div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Correo electrónico <span class="text-danger">*</span></label>
+                            <input type="email" class="form-control" id="email" required autocomplete="email">
+                            <div class="invalid-feedback" id="emailError"></div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="age" class="form-label">Edad <span class="text-danger">*</span></label>
+                            <input type="number" class="form-control" id="age" min="18" max="99" required>
+                            <div class="invalid-feedback" id="ageError"></div>
+                        </div>
+
+                        <div class="mb-4">
+                            <label for="language" class="form-label">Lenguaje de programación preferido <span class="text-danger">*</span></label>
+                            <select class="form-select" id="language" required>
+                                <option value="">Seleccione un lenguaje</option>
+                                <option value="javascript">JavaScript</option>
+                                <option value="typescript">TypeScript</option>
+                                <option value="python">Python</option>
+                                <option value="java">Java</option>
+                                <option value="kotlin">Kotlin</option>
+                                <option value="go">Go</option>
+                                <option value="rust">Rust</option>
+                                <option value="csharp">C#</option>
+                                <option value="php">PHP</option>
+                                <option value="ruby">Ruby</option>
+                                <option value="swift">Swift</option>
+                            </select>
+                            <div class="invalid-feedback" id="languageError"></div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary w-100">
+                            <i class="bi bi-person-plus"></i> Registrarse
+                        </button>
+                    </form>
+
+                    <div class="alert alert-success mt-4 success-message" id="successMessage" role="alert">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <strong>¡Registro completado con éxito!</strong><br>
+                        Bienvenido a la plataforma de desarrollo
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="../PUBLIC/JS/Registro.js"></script>
+
+</body>
+</html>
